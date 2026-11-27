@@ -1,0 +1,38 @@
+body {
+    background-color: #ebd2dd;
+    font-family: Arial;
+    text-align: center;
+    color:#2a2f37
+}
+
+h1 {
+    color: #004aad;
+}
+h2{
+    color:#004aad
+}
+
+button {
+    background-color: #2a2f37;
+    color: #ebd2dd;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+}
+img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    text-align: center;
+}
+button {
+    border-radius: 10px;
+}
+audio {
+    width: 350px;
+    display: block;
+    margin: 20px auto;
+}
+p4{
+    color:#004aad
+}
